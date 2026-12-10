@@ -1,1 +1,62 @@
 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Book Store</title>
+    <link rel="stylesheet" href="miniproject.css">
+</head>
+<body>
+
+<header>
+    <h1>📚 Online Book Store</h1>
+    <input type="text" id="search"
+    placeholder="Search books..." onkeyup="searchBooks()">
+    <button onclick="showCart()">Cart 🛒
+    (<span id="count">0</span>)</button>
+</header>
+
+<h2>Available Books</h2>
+
+<div class="books" id="bookList">
+
+    <div class="book">
+        <img src="https://covers.openlibrary.org/b/isbn/9780131103627-L.jpg">
+        <h3>C Programming</h3>
+        <p>₹350</p>
+        <button onclick="addCart('C Programming',350)">Add to Cart</button>
+    </div>
+
+    <div class="book">
+        <img src="https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg">
+        <h3>Clean Code</h3>
+        <p>₹450</p>
+        <button onclick="addCart('Clean Code',450)">Add to Cart</button>
+    </div>
+
+    <div class="book">
+        <img src="https://covers.openlibrary.org/b/isbn/9781491950296-L.jpg">
+        <h3>Python Basics</h3>
+        <p>₹300</p>
+        <button onclick="addCart('Python Basics',300)">Add to Cart</button>
+    </div>
+
+    <div class="book">
+        <img src="https://covers.openlibrary.org/b/isbn/9780134685991-L.jpg">
+        <h3>Java Programming</h3>
+        <p>₹400</p>
+        <button onclick="addCart('Java Programming',400)">Add to Cart</button>
+    </div>
+
+</div>
+
+<h2>Shopping Cart</h2>
+<div id="cartItems">No books added.</div>
+<h3 id="total">Total: ₹0</h3>
+
+<footer>
+    <p>© 2026 Online Book Store</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
